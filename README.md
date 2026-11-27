@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/talh4ciftci"><img src="./assets/github.svg" width="32%" alt="GitHub" /></a>
+  <a href="https://github.com/StadeDevelopment"><img src="./assets/stade.svg" width="32%" alt="StadeDevelopment" /></a>
   <a href="https://discord.com/users/776836468672692274"><img src="./assets/discord.svg" width="32%" alt="Discord" /></a>
   <a href="https://t.me/talh4ciftci"><img src="./assets/telegram.svg" width="32%" alt="Telegram" /></a>
 </p>

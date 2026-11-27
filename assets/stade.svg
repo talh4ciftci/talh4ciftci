@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="96" viewBox="0 0 224 96" role="img" aria-labelledby="title">
+  <title id="title">StadeDevelopment</title>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#102F37"/>
+      <stop offset="1" stop-color="#06171B"/>
+    </linearGradient>
+    <linearGradient id="frame" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#3A7A83"/>
+      <stop offset="1" stop-color="#1A3C44"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1">
+      <stop stop-color="#34D9E5" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#34D9E5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="222" height="94" rx="16" fill="url(#surface)"/>
+  <rect x="1" y="1" width="222" height="94" rx="16" fill="url(#glow)" stroke="url(#frame)"/>
+  <path transform="translate(15 28) scale(.037) translate(-346 -255)"
+        fill="#FFFCFC"
+        d="M800 255 1252 516 Q1255 518 1255 523 V657 Q1255 726 1245 783
+           L801 528 689 593 1217 898 C1162 1054 1047 1188 800 1327
+           C570 1194 414 1059 359 808 L806 1066 Q852 1039 892 986
+           L350 673 Q346 671 346 666 V521 Q346 517 350 515 Z"/>
+  <text x="65" y="45" fill="#F5F5F5" font-family="Georgia,serif" font-size="28">Stade</text>
+  <text x="66" y="68" fill="#A9C5C9" font-family="Arial,sans-serif" font-size="18">Development</text>
+  <path d="m199 46 10-10m-9 0h9v9" fill="none" stroke="#6DEDF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
