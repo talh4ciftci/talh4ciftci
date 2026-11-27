@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="96" viewBox="0 0 224 96" role="img" aria-labelledby="title">
+  <title id="title">GitHub — @talh4ciftci</title>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#102F37"/>
+      <stop offset="1" stop-color="#06171B"/>
+    </linearGradient>
+    <linearGradient id="frame" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#3A7A83"/>
+      <stop offset="1" stop-color="#1A3C44"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1">
+      <stop stop-color="#34D9E5" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#34D9E5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="222" height="94" rx="16" fill="url(#surface)"/>
+  <rect x="1" y="1" width="222" height="94" rx="16" fill="url(#glow)" stroke="url(#frame)"/>
+  <rect x="14" y="28" width="40" height="40" rx="12" fill="#10363E" stroke="#2C646C"/>
+  <g transform="translate(21 35) scale(1.08)" color="#6DEDF0"><path d="M12 2C6.48 2 2 6.59 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49v-1.91c-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.55 2.34 1.1 2.91.84.09-.66.35-1.1.63-1.35-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.95c.85 0 1.7.12 2.5.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.81c0 .27.18.59.69.49A10.23 10.23 0 0 0 22 12.25C22 6.59 17.52 2 12 2Z" fill="currentColor"/></g>
+  <text x="65" y="45" fill="#F5F5F5" font-family="Georgia,serif" font-size="28">GitHub</text>
+  <text x="66" y="68" fill="#A9C5C9" font-family="Arial,sans-serif" font-size="17">@talh4ciftci</text>
+  <path d="m199 46 10-10m-9 0h9v9" fill="none" stroke="#6DEDF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
